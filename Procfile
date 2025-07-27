@@ -1,1 +1,1 @@
-web: gunicorn Blogging.wsgi:application
+web: gunicorn blogspot.wsgi:application
