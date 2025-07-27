@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Edit Profile Page{% endblock %}
+{% block content %}
+{%if user.is_authenticated%}
+    {%if user.id == profile.user.id%}
+        <h1> Edit Profile </h1>
+        <br/>
+        <div class= "form-group">
+    <form method ="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+                
+                {{ form.as_p}}
+                <button class= "btn btn-outline-secondary">Post</button>
+        </div>
+    {%else%}
+        <h3> You are not authorized to edit this profile </h3>
+    {%endif%}
+    
+    
+{%else%}
+    <strong>Plz Do Login or Register To Edit Profile </strong>
+{%endif%}
+{% endblock %}

@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% load static%}
+{% block title %} {{post.title}}{% endblock %}
+{% block content %}
+
+<h1> {{post.title}} </h1> 
+
+<small> {{post.author}} - {{post.post_date}} </small><br/><br/>
+{% if post.image %}
+  <img src="{{ post.image.url}}" width=300><br/>
+{% endif %}
+{{post.body|safe}}
+<br/>
+
+
+{%if user.is_authenticated%}
+    {%if post.author == user%}
+        <a href="{% url 'editpost' post.pk %}"class="btn btn-outline-warning"> Edit </a>
+        <a href="{% url 'deletepost' post.pk %}"class="btn btn-outline-danger"> delete </a>
+    {%endif%}
+{%endif%}
+<br/>
+<hr/>
+
+
+<form action="{% url 'like_post' post.pk %}" method="POST">
+    {% csrf_token %}
+    {% if user.is_authenticated%}
+        {% if liked %}  
+            <button type="submit", name= "post_id", value= {{ post.id }} class="btn btn-outline-danger">unLike -({{total_likes}}) </button>
+        {% else %}
+            <button type="submit", name= "post_id", value= {{ post.id }} class="btn btn-outline-primary">Like -({{total_likes}}) </button> 
+        {% endif %}
+    {% else %}
+        <a href="{% url 'login' %}" class="btn btn-outline-primary">Login to Like</a>
+    {% endif %}
+</form>
+<br/>
+<h3>Comments</h3>
+<hr/>
+
+
+{% if not post.comments.all %}
+  
+  <p>No comment yet</p> <a href="{% url 'add_comment' post.pk %}"> Add Comment</a>
+{% else %}
+  <a href="{% url 'add_comment' post.pk %}"> Add Comment</a>
+  <br/><br/>
+  {% for comment in post.comments.all%}
+    <strong>{{comment.name}} {{comment.date_added}}</strong><br/>
+      {{comment.body}}<br/>
+      
+  {% endfor %}
+  
+{% endif %}
+<br/>
+<hr/>
+
+<p class="card-text"><small class="text-muted">Authour: 
+<div class="card mb-4 border-0" style="height: auto;">
+  <div class="row g-0 align-items-center">
+    <!-- Profile Image -->
+    <div class="col-auto">
+    {% if post.author.profile.profile_image %}
+      <img src="{{ post.author.profile.profile_image.url }}" alt="Profile" width="60" height="60" class="img-fluid ms-3" style="border-radius: 15px;">
+    {% else %}
+      <img src="{% static 'image/default_profile.jpg' %}" alt="Default Profile" width="60" height="60" class="img-fluid ms-3" style="border-radius: 15px;">
+    {% endif %}
+      
+    </div>
+
+    <!-- Profile Text -->
+    <div class="col">
+      <div class="card-body py-2 px-3">
+        <h6 class="card-title mb-1"><a href="{% url 'profile' post.author.profile.id %}" class="text-dark">{{ post.author.first_name }} {{ post.author.last_name }}</a></h6>
+        <p class="card-text"><small>{{ post.author.profile.bio }}</small></p>
+        <p class="card-text"><small class="text-muted">Follow authour: 
+            {%if post.author.profile.facebook%}
+            <a href="{{post.author.profile.facebook}}" class="text-dark">Facebook</a> | 
+            {%endif%}
+            {%if post.author.profile.linkdin%}
+            <a href="{{post.author.profile.linkdin}}" class="text-dark">linkdin</a> | 
+            {%endif%}
+            {%if post.author.profile.instagram%}
+            <a href="{{post.author.profile.instagram}}" class="text-dark">Instagram</a>
+            {%endif%}   </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+{% endblock %}

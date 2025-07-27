@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Add New Categories{% endblock %}
+{% block content %}
+{%if user.is_authenticated%}
+    <h1> Add New Categories... </h1>
+    <br/>
+    <div class= "form-group">
+        <form method ="POST">
+            {% csrf_token %}
+            {{ form.as_p}}
+            <button class= "btn btn-outline-secondary">Add</button>
+    </div>
+{%else%}
+    <strong>Plz Do Login or Register To Add Post </strong>
+{%endif%}
+{% endblock %}

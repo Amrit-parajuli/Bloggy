@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Create a blog{% endblock %}
+{% block content %}
+{%if user.is_authenticated%}
+    <h1> Add Post... </h1>
+    <br/>
+    <div class= "form-group">
+        <form method ="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+            {{ form.media}}
+            {{ form.as_p}}
+            <button class= "btn btn-outline-secondary">Post</button>
+        </form>
+    </div>
+    {{post.body|safe}}
+    <script>
+        var name= "{{user.id}}";
+        document.getElementById("authors").value = name;
+    </script>
+{%else%}
+    <strong>Plz Do Login or Register To Add Post </strong>
+{%endif%}
+{% endblock %}

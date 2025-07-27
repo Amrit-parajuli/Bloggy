@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load static%}
+{% block content %}
+
+<h1> User profile </h1><br/>
+<br/>
+<div class="card mb-4 border-0" style="height: auto;">
+  <div class="row g-0 align-items-center">
+    <!-- Profile Image -->
+    <div class="col-auto">
+    {% if page_user.profile_image %}
+      <img src="{{ page_user.profile_image.url }}" alt="Profile" width="60" height="60" class="img-fluid ms-3" style="border-radius: 15px;">
+    {% else %}
+      <img src="{% static 'image/default_profile.jpg' %}" alt="Default Profile" width="60" height="60" class="img-fluid ms-3" style="border-radius: 15px;">
+    {% endif %}
+      
+    </div>
+
+    <!-- Profile Text -->
+    <div class="col">
+      <div class="card-body py-2 px-3">
+        <h6 class="card-title mb-1">{{ page_user.user.first_name }} {{ page_user.user.last_name }}</h6>
+        <p class="card-text"><small>{{ page_user.bio }}</small></p>
+        <p class="card-text"><small class="text-muted">Follow authour: 
+            {%if page_user.facebook%}
+            <a href="{{page_user.facebook}}" class="text-dark">Facebook</a> | 
+            {%endif%}
+            {%if page_user.linkdin%}
+            <a href="{{page_user.linkdin}}" class="text-dark">linkdin</a> | 
+            {%endif%}
+            {%if page_user.instagram%}
+            <a href="{{page_user.instagram}}" class="text-dark">Instagram</a>
+            {%endif%}   </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+{% endblock %}
