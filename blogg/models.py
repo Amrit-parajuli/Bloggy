@@ -28,7 +28,7 @@ class profile(models.Model):
 
 class post(models.Model): 
     title= models.CharField(max_length=255)
-    image= models.ImageField(null=True, blank=True, upload_to="images/")
+    image= models.ImageField('image',null=True, blank=True)
     author= models.ForeignKey(User, on_delete=models.CASCADE)
     body= RichTextField(blank=True, null=True)
     post_date= models.DateField(auto_now_add=True)
