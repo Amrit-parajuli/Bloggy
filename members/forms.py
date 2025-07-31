@@ -57,3 +57,15 @@ class RegistrationForm(UserCreationForm):
             'email': forms.EmailInput(attrs={'class': 'form-control'}),
             
         }
+class EditProfileForm(forms.ModelForm):
+    class Meta:
+        model = models.profile
+        fields = ['bio', 'profile_image', 'facebook', 'twitter', 'linkedin', 'instagram']
+        widgets = {
+            'bio': forms.Textarea(attrs={'class': 'form-control'}),
+            'profile_image': forms.ClearableFileInput(attrs={'class': 'form-control-file'}),
+            'facebook': forms.TextInput(attrs={'class': 'form-control'}),
+            'twitter': forms.TextInput(attrs={'class': 'form-control'}),
+            'linkedin': forms.TextInput(attrs={'class': 'form-control'}),
+            'instagram': forms.TextInput(attrs={'class': 'form-control'}),
+        }

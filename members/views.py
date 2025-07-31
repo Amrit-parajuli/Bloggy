@@ -2,7 +2,7 @@ from django.shortcuts import render , get_object_or_404
 from django.views.generic import CreateView, UpdateView, DetailView
 from django.contrib.auth.views import PasswordChangeView
 from django.contrib.auth.forms import UserCreationForm, UserChangeForm, PasswordChangeForm
-from .forms import EditUserForm, PasswordChangingForm, ProfileForm, RegistrationForm
+from .forms import EditUserForm, PasswordChangingForm, ProfileForm, RegistrationForm, EditProfileForm
 from blogg.models import profile    
 from django.urls import reverse_lazy
 # Create your views here.
@@ -17,7 +17,7 @@ class EditProfileview(UpdateView):
     model = profile
     
     template_name = 'registration/edit_profile.html'
-    fields= ['user','profile_image', 'bio',  'facebook', 'twitter', 'instagram']
+    form_class= EditProfileForm
     success_url = reverse_lazy('home')
     
     def get_object(self):
