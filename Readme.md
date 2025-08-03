@@ -20,13 +20,7 @@ Bloggy is a fully functional blog platform built with Django, featuring user aut
 
 ---
 
-## 📸 Screenshots
 
-| Landing Page | Admin Panel | Post View |
-|--------------|-------------|------------|
-| (Add screenshots here if you want) |
-
----
 
 ## 🛠 Tech Stack
 
