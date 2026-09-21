@@ -24,12 +24,34 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY =  config('SECRET_KEY')
+# Read from the environment when available. The fallback exists only so local
+# development and tooling can import settings without a .env file present;
+# always set SECRET_KEY in a real deployment.
+SECRET_KEY = config('SECRET_KEY', default='django-insecure-local-dev-key-not-for-production')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', default=False, cast=bool)
 
-ALLOWED_HOSTS = config('ALLOWED_HOSTS').split(',')
+ALLOWED_HOSTS = [
+    h.strip()
+    for h in config(
+        'ALLOWED_HOSTS',
+        default='bloggy-1-ri2q.onrender.com,bloggy-we.netlify.app,localhost,127.0.0.1',
+    ).split(',')
+    if h.strip()
+]
+
+# Netlify proxies this site and forwards the browser's Origin header, which no
+# longer matches the Host Django sees. Without these entries every POST (login,
+# registration, comments, creating a post) fails CSRF verification.
+CSRF_TRUSTED_ORIGINS = [
+    o.strip()
+    for o in config(
+        'CSRF_TRUSTED_ORIGINS',
+        default='https://bloggy-we.netlify.app,https://bloggy-1-ri2q.onrender.com',
+    ).split(',')
+    if o.strip()
+]
 
 
 # Application definition

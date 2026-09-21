@@ -1,0 +1,19 @@
+# Netlify cannot execute Python, so the Django app in this repo (see Procfile:
+# `gunicorn blogspot.wsgi:application`) cannot be hosted here. Instead Netlify
+# proxies every request through to the running Django deployment.
+#
+# `publish` deliberately points at a near-empty directory rather than the repo
+# root. Publishing the root exposed db.sqlite3, manage.py and the Python
+# sources as downloadable static files.
+
+[build]
+  publish = "netlify_public"
+
+# Catch-all proxy to the Django origin. `status = 200` makes this a rewrite
+# rather than a redirect, so the URL stays on this domain, and `force = true`
+# ensures it takes precedence over any published file.
+[[redirects]]
+  from = "/*"
+  to = "https://bloggy-1-ri2q.onrender.com/:splat"
+  status = 200
+  force = true
