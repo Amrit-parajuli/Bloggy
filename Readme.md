@@ -42,9 +42,8 @@ Add these environment variables in the Vercel project settings:
 - `DATABASE_URL` (recommended; use a persistent PostgreSQL database)
 
 For Supabase Storage uploads, set `SUPABASE_S3_ACCESS_KEY`, `SUPABASE_S3_SECRET_KEY`,
-and `SUPABASE_S3_ENDPOINT`. `SUPABASE_PROJECT_REF` is inferred from the standard
-`<project-ref>.storage.supabase.co` or `<project-ref>.supabase.co` endpoint if omitted. The `blog-images` bucket must exist
-and be public because image URLs are served without signed URLs.
+and `SUPABASE_S3_ENDPOINT`. The `blog-images` bucket must exist. Django generates
+time-limited signed URLs, so the bucket can remain private.
 Without these storage variables, uploaded files use local disk, which is not persistent on Vercel.
 
 ---
