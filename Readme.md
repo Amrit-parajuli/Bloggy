@@ -4,7 +4,7 @@ Bloggy is a fully functional blog platform built with Django, featuring user aut
 
 ## 🔗 Live Demo
 
-👉 [Visit Bloggy](https://bloggy-1-ri2q.onrender.com/)
+👉 [Visit Bloggy](https://bloggy-ten.vercel.app/)
 
 ---
 
@@ -43,7 +43,7 @@ Add these environment variables in the Vercel project settings:
 
 For Supabase Storage uploads, set `SUPABASE_S3_ACCESS_KEY`, `SUPABASE_S3_SECRET_KEY`,
 and `SUPABASE_S3_ENDPOINT`. `SUPABASE_PROJECT_REF` is inferred from the standard
-`<project-ref>.supabase.co` endpoint if omitted. The `blog-images` bucket must exist
+`<project-ref>.storage.supabase.co` or `<project-ref>.supabase.co` endpoint if omitted. The `blog-images` bucket must exist
 and be public because image URLs are served without signed URLs.
 Without these storage variables, uploaded files use local disk, which is not persistent on Vercel.
 

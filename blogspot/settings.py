@@ -109,12 +109,18 @@ if SUPABASE_STORAGE_CONFIGURED:
         )
     if not SUPABASE_PROJECT_REF:
         endpoint_host = urlparse(SUPABASE_S3_ENDPOINT).hostname or ""
-        if endpoint_host.endswith(".supabase.co"):
-            SUPABASE_PROJECT_REF = endpoint_host.removesuffix(".supabase.co")
+        for suffix in (".storage.supabase.co", ".supabase.co"):
+            if endpoint_host.endswith(suffix):
+                SUPABASE_PROJECT_REF = endpoint_host.removesuffix(suffix)
+                break
+    elif SUPABASE_PROJECT_REF.endswith(".storage"):
+        SUPABASE_PROJECT_REF = SUPABASE_PROJECT_REF.removesuffix(".storage")
+    elif SUPABASE_PROJECT_REF.endswith(".supabase.co"):
+        SUPABASE_PROJECT_REF = SUPABASE_PROJECT_REF.removesuffix(".supabase.co")
     if not SUPABASE_PROJECT_REF:
         raise ImproperlyConfigured(
             "Set SUPABASE_PROJECT_REF or use a Supabase S3 endpoint with a "
-            "<project-ref>.supabase.co hostname"
+            "<project-ref>.storage.supabase.co or <project-ref>.supabase.co hostname"
         )
 
     STORAGES = {
