@@ -27,8 +27,24 @@ Bloggy is a fully functional blog platform built with Django, featuring user aut
 - **Backend**: Django (Python)  
 - **Frontend**: HTML, CSS (custom)  
 - **Database**: SQLite (default)  
-- **Deployment**: Render  
+- **Deployment**: Render, Vercel
 - **Version Control**: Git & GitHub  
+
+---
+
+## Deploying on Vercel
+
+Vercel detects the Django project from `manage.py` and uses the WSGI application in `blogspot/wsgi.py`.
+Add these environment variables in the Vercel project settings:
+
+- `SECRET_KEY` (required; use a unique secret value)
+- `DEBUG` = `False`
+- `DATABASE_URL` (recommended; use a persistent PostgreSQL database)
+
+For Supabase Storage uploads, also set `SUPABASE_PROJECT_REF`, `SUPABASE_S3_ACCESS_KEY`,
+`SUPABASE_S3_SECRET_KEY`, and `SUPABASE_S3_ENDPOINT`. The `blog-images` bucket must exist
+and be public because image URLs are served without signed URLs.
+Without these storage variables, uploaded files use local disk, which is not persistent on Vercel.
 
 ---
 
