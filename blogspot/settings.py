@@ -93,8 +93,8 @@ MEDIA_ROOT = BASE_DIR / 'media'
 # Uploaded images go to Supabase Storage only when the keys are set.
 # With no keys (for example local development) Django saves them in the local media/ folder.
 SUPABASE_S3_ACCESS_KEY = config("SUPABASE_S3_ACCESS_KEY", default="")
-if SUPABASE_S3_ACCESS_KEY:
-    SUPABASE_PROJECT_REF = config("SUPABASE_PROJECT_REF")
+SUPABASE_PROJECT_REF = config("SUPABASE_PROJECT_REF", default="")
+if SUPABASE_S3_ACCESS_KEY and SUPABASE_PROJECT_REF:
     STORAGES = {
         "default": {
             "BACKEND": "storages.backends.s3.S3Storage",
