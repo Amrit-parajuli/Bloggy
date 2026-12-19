@@ -26,3 +26,5 @@ tzdata==2024.2
 whitenoise==6.9.0
 cloudinary==1.44.1
 django-cloudinary-storage==0.3.0
+dj-database-url
+psycopg2-binary

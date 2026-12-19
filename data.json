@@ -1,0 +1,275 @@
+[
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$xLjratrnYVPnhb31LGR9oO$vzGakJG2aNC+41hkbLhu2gWfiGSXSbTgMI+AiRgoEq4=",
+    "last_login": "2025-08-02T17:14:27.002Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2024-11-26T16:46:04.130Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$NVqi99c2wnZpQuUhCjIiJr$km4g90FI+7eOAlITLYF8I8q1u8wJ3qZ+7PZY3kgRD2o=",
+    "last_login": "2025-07-31T15:24:08.181Z",
+    "is_superuser": false,
+    "username": "AmritParajuli",
+    "first_name": "Amrit",
+    "last_name": "Parajuli",
+    "email": "prjamrit56@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2024-11-28T03:44:32Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$wy6GpgAbeuhln0eIpwtn2j$6tJPz4UFGYjj3f7D849QYite9mLX5rjZCpfgVV4zk6s=",
+    "last_login": "2025-07-31T15:24:22.392Z",
+    "is_superuser": false,
+    "username": "Aayushma",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-07-08T08:29:10.802Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$11LyrxzbxqjlMtBJUROWzB$gX9dcO6U6W7pTYjRbOaH41D9vP3SwEM8ACKS7OSVELI=",
+    "last_login": "2025-07-25T17:35:53.817Z",
+    "is_superuser": false,
+    "username": "samir",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-07-21T18:52:17.260Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$knpQZdxMJlULIbA8stUzH9$ipuEhirgOxlmgCIkHH0WPBdpoGZvI7raxbUCpzFAUls=",
+    "last_login": "2025-07-31T16:00:04.248Z",
+    "is_superuser": false,
+    "username": "aayush",
+    "first_name": "aayush",
+    "last_name": "rijal",
+    "email": "prjamrit56@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-07-25T17:37:46.876Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "blogg.categories",
+  "pk": 1,
+  "fields": {
+    "create_categoriesies": "coding"
+  }
+},
+{
+  "model": "blogg.categories",
+  "pk": 4,
+  "fields": {
+    "create_categoriesies": "Science and Technology"
+  }
+},
+{
+  "model": "blogg.categories",
+  "pk": 5,
+  "fields": {
+    "create_categoriesies": "Geographical"
+  }
+},
+{
+  "model": "blogg.categories",
+  "pk": 6,
+  "fields": {
+    "create_categoriesies": "enviromental"
+  }
+},
+{
+  "model": "blogg.categories",
+  "pk": 9,
+  "fields": {
+    "create_categoriesies": "coding tutorial"
+  }
+},
+{
+  "model": "blogg.categories",
+  "pk": 12,
+  "fields": {
+    "create_categoriesies": "sports"
+  }
+},
+{
+  "model": "blogg.profile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "AmritParajuli"
+    ],
+    "bio": "This is the official account of Mr. Parajuli..",
+    "profile_image": "profile_images/me.jpg",
+    "facebook": "https://www.facebook.com/amrit.parajuli.944",
+    "twitter": null,
+    "linkedin": "https://www.linkedin.com/in/amrit-parajuli-0181b8239/",
+    "instagram": "https://www.instagram.com/amrit_parajuli1/"
+  }
+},
+{
+  "model": "blogg.profile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "admin"
+    ],
+    "bio": "This is admin..",
+    "profile_image": "",
+    "facebook": null,
+    "twitter": null,
+    "linkedin": null,
+    "instagram": null
+  }
+},
+{
+  "model": "blogg.profile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "Aayushma"
+    ],
+    "bio": "this profile belongs to aayushma",
+    "profile_image": "profile_images/WIN_20240320_10_51_05_Pro.jpg",
+    "facebook": "https://www.facebook.com/aayushma",
+    "twitter": "twitter/aayusgma",
+    "linkedin": null,
+    "instagram": null
+  }
+},
+{
+  "model": "blogg.profile",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "samir"
+    ],
+    "bio": "this is official account of samir",
+    "profile_image": "profile_images/Pi7_Passport_Photo.jpg",
+    "facebook": "https://www.facebook.com/",
+    "twitter": null,
+    "linkedin": null,
+    "instagram": null
+  }
+},
+{
+  "model": "blogg.profile",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "aayush"
+    ],
+    "bio": "hey  i am aayush rijal",
+    "profile_image": "profile_images/imresizer-1722665049590.jpg",
+    "facebook": null,
+    "twitter": null,
+    "linkedin": null,
+    "instagram": null
+  }
+},
+{
+  "model": "blogg.post",
+  "pk": 20,
+  "fields": {
+    "title": "Artifical Intelligence",
+    "image": "images/robot_ai.png",
+    "author": [
+      "AmritParajuli"
+    ],
+    "body": "<p>Artificial Intelligence: Transforming the Future Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think, learn, and make decisions. It is a rapidly growing field that is changing the way we live and work. From simple tasks like voice recognition in smartphones to complex applications such as self-driving cars, AI is becoming an essential part of modern technology.</p>\r\n\r\n<p>AI systems work by processing large amounts of data, recognizing patterns, and making predictions or decisions based on that data. Machine learning, a subset of AI, allows computers to improve their performance over time without being explicitly programmed. This capability has enabled AI to excel in areas like natural language processing, image recognition, and robotics. One of the biggest benefits of AI is its ability to automate repetitive and mundane tasks. This frees up human workers to focus on more creative and strategic activities. For example, AI-powered chatbots can handle customer service inquiries 24/7, improving efficiency and customer satisfaction. In healthcare, AI helps doctors diagnose diseases faster by analyzing medical images with high accuracy. However, AI also brings challenges. Ethical concerns about privacy, bias, and job displacement are growing as AI becomes more integrated into society. It is important to develop AI responsibly, ensuring transparency and fairness. Governments, companies, and researchers must work together to create regulations and standards that protect individuals and promote the beneficial use of AI.</p>\r\n\r\n<p>In conclusion, AI is a powerful tool that holds great promise for improving our lives. It has already transformed many industries and will continue to do so in the future. By embracing AI with careful consideration of its ethical implications, we can harness its potential to build a better and smarter world.</p>",
+    "post_date": "2025-06-12",
+    "categories": "coding",
+    "snippet": "Introduction on Artifical Intelligence",
+    "like": []
+  }
+},
+{
+  "model": "blogg.post",
+  "pk": 22,
+  "fields": {
+    "title": "🏏 Nepal’s Real Path to the 2026 ICC T20 World Cup",
+    "image": "images/nepal.jpeg",
+    "author": [
+      "AmritParajuli"
+    ],
+    "body": "<p>Nepal&#39;s roadmap to the T20 World Cup 2026 is clearer than ever &mdash; featuring high-intensity international tours, top-class training, and historic bilateral series.</p>\r\n\r\n<hr />\r\n<h3>1. 🇦🇺 <strong>Top End T20 Series in Australia</strong> (Darwin, August 14&ndash;24, 2025)</h3>\r\n\r\n<p>Nepal has been confirmed as the <strong>first international team</strong> for the 2025 Top End T20 Series in Darwin. The team will play <strong>at least six T20I matches</strong> across multiple venues including DXC Arena, TIO Stadium, and Cazaly&rsquo;s Arena <a href=\"https://cricketaddictor.com/cricket-news/nepal-to-kick-off-world-cup-preparation-in-australia-with-top-end-t20-series-123220/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">icc+3Cricket Addictor+3OneCricket+3</a><a href=\"https://kathmandupost.com/national/2025/06/27/nepal-men-s-team-to-participate-in-aussies-top-end-t20-series?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Outlook India+5The Kathmandu Post+5Cricket Addictor+5</a>.<br />\r\nThis landmark tour marks Nepal&rsquo;s <strong>first official T20 series in Australia</strong>, offering invaluable exposure to Aussie playing conditions ahead of critical qualifiers <a href=\"https://cricketaddictor.com/cricket-news/nepal-to-kick-off-world-cup-preparation-in-australia-with-top-end-t20-series-123220/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">ESPN Cricinfo+5Cricket Addictor+5Cricket.com+5</a>.</p>\r\n\r\n<hr />\r\n<h3>2. 🇮🇳 <strong>Training Camp at NCA Bengaluru</strong> (July&ndash;August 2025)</h3>\r\n\r\n<p>Nepal is set for a <strong>two-week training camp</strong> at the <strong>National Cricket Academy (NCA)</strong> in Bengaluru from July 21 to August 3, in partnership with BCCI and Indian Cricket Association <a href=\"https://www.facebook.com/groups/370174241257772/posts/1285103963098124/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Wikipedia+4Facebook+4Hindustan Times+4</a>.<br />\r\nThis program gives Nepal access to world-class facilities and expert coaching ahead of the pre-World Cup grind.</p>\r\n\r\n<hr />\r\n<h3>3. 🇦🇪 <strong>Historic First-ever Bilateral T20I Series with West Indies</strong> (Sharjah, UAE &mdash; Sept 27&ndash;30, 2025)</h3>\r\n\r\n<p>In a historic milestone, Nepal will play a <strong>3‑match T20I series vs West Indies</strong> at Sharjah Cricket Stadium <a href=\"https://cricketaddictor.com/cricket-news/nepal-to-kick-off-world-cup-preparation-in-australia-with-top-end-t20-series-123220/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Cricket Addictor+1The Times of India+1</a><a href=\"https://www.icc-cricket.com/news/historic-t20i-series-between-nepal-and-west-indies-locked-in?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">daily-sun+12icc+12Wikipedia+12</a>.<br />\r\nThis marks the <strong>first bilateral series between Nepal and a full ICC member nation</strong>, offering elite-level competition just before the Asia-EAP regional qualifiers in Oman <a href=\"https://en.wikipedia.org/wiki/Nepal_vs_West_Indies_T20I_Series%2C_2025?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Cricket.com+4Wikipedia+4The Kathmandu Post+4</a>.</p>\r\n\r\n<hr />\r\n<h3>🔍 Why This Matters for 2026 Success</h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>Exposure to diverse conditions</strong> &mdash; Australia, UAE, and India provide varied surfaces and climates to adapt and evolve.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Quality match practice</strong> &mdash; Competitive series like Dar&shy;win and Sharjah build readiness under pressure.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Professional coaching environment</strong> &mdash; Access to BCCI&rsquo;s coaching and training standards elevates preparation <a href=\"https://cricketaddictor.com/cricket-news/nepal-to-kick-off-world-cup-preparation-in-australia-with-top-end-t20-series-123220/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Cricket Addictor</a><a href=\"https://www.youtube.com/watch?v=8oanJ202Pmw&amp;utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Epardafas+2YouTube+2The Times of India+2</a>.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Building momentum before qualifiers</strong> &mdash; These events act as critical stepping stones toward Asia‑EAP qualifiers in <strong>October 2025</strong>.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🧠 What CAN is Planning Next</h3>\r\n\r\n<p>The Cricket Association of Nepal (CAN) is exploring additional <strong>bilateral series before the Asia Cup</strong>, further strengthening preparation and giving more players international exposure.</p>\r\n\r\n<hr />\r\n<h3>✅ Summary Timeline</h3>\r\n\r\n<table>\r\n\t<thead>\r\n\t\t<tr>\r\n\t\t\t<th><strong>Phase</strong></th>\r\n\t\t\t<th><strong>Details</strong></th>\r\n\t\t</tr>\r\n\t</thead>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td>🇮🇳 Training in India</td>\r\n\t\t\t<td>NCA Bengaluru camp &mdash; July 21 to Aug 3, 2025</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>🇦🇺 Tour to Australia</td>\r\n\t\t\t<td>Top End T20 Series &mdash; Darwin, Aug 14&ndash;24, 2025</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>🇦🇪 Bilateral Series</td>\r\n\t\t\t<td>Nepal vs West Indies &mdash; Sharjah, Sept 27&ndash;30, 2025</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>🔜 Qualifiers</td>\r\n\t\t\t<td>Asia‑EAP Regional Qualifiers &mdash; Oman, October 2025</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>🏆 World Cup 2026</td>\r\n\t\t\t<td>India &amp; Sri Lanka (if qualification secured)</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<hr />\r\n<h3>💬 Final Thoughts</h3>\r\n\r\n<p>Nepal&#39;s preparation is now strategic and structured &mdash; with international tours, elite-level training, and historic bilateral exposure. This is more than participation: Nepal is positioning itself as a serious contender in the 2026 T20 World Cup race.</p>",
+    "post_date": "2025-07-27",
+    "categories": "sports",
+    "snippet": "Nepal Preparation For T20 world cup",
+    "like": []
+  }
+},
+{
+  "model": "blogg.post",
+  "pk": 25,
+  "fields": {
+    "title": "GitHub and Its Game-Changing AI Tool: Copilot",
+    "image": "images/copilot.jpg",
+    "author": [
+      "AmritParajuli"
+    ],
+    "body": "<p>In the world of software development, GitHub has long been the go-to platform for storing and sharing code. But now, it&#39;s doing something even more exciting &mdash; it&rsquo;s helping you write code with <strong>AI</strong>. Meet <strong>GitHub Copilot</strong>, your new AI-powered coding assistant.</p>\r\n\r\n<hr />\r\n<h3>🧠 What is GitHub?</h3>\r\n\r\n<p>GitHub is a cloud-based platform that allows developers to store their code online, track changes, and collaborate with others from anywhere in the world. It uses <strong>Git</strong>, a version control system that keeps track of every modification to your code, making it easy to manage projects of all sizes.</p>\r\n\r\n<p>With GitHub, teams can work together on the same project, review each other&rsquo;s work, and merge code updates without overwriting each other. It&rsquo;s like Google Docs &mdash; but for code.</p>\r\n\r\n<hr />\r\n<h3>🤖 Introducing GitHub Copilot</h3>\r\n\r\n<p>GitHub Copilot is an <strong>AI coding assistant</strong> created by GitHub in collaboration with OpenAI. It acts like a smart autocomplete tool for your code editor. As you type, Copilot suggests whole lines, functions, or even boilerplate code &mdash; helping you write faster and smarter.</p>\r\n\r\n<p>Whether you&#39;re building a web app, writing a script, or just learning to code, Copilot gives you a powerful head start. It supports many popular programming languages including Python, JavaScript, TypeScript, Go, Ruby, and more.</p>\r\n\r\n<hr />\r\n<h3>💡 How Does It Work?</h3>\r\n\r\n<p>Copilot uses a machine learning model trained on billions of lines of code. It analyzes the context of what you&#39;re typing and offers suggestions that are often surprisingly accurate.</p>\r\n\r\n<p>For example:</p>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p>Type <code>def</code> in Python, and it may write an entire function for you.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>Write a comment like <em>&ldquo;sort a list of numbers&rdquo;</em>, and Copilot might generate the full code to do that.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>It can also learn your coding patterns and become smarter the more you use it.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🔥 Key Features of GitHub Copilot</h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p>⚡ <strong>Real-time Suggestions</strong> &ndash; As you code, Copilot offers live completions.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>🧩 <strong>Multi-language Support</strong> &ndash; Works with dozens of languages and frameworks.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>📚 <strong>Documentation Helper</strong> &ndash; Explains code and helps write comments and docstrings.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>🧪 <strong>Test Case Generator</strong> &ndash; Helps generate unit tests and test data.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>🤝 <strong>Seamless Editor Integration</strong> &ndash; Works inside editors like <strong>VS Code</strong>, <strong>Neovim</strong>, and <strong>JetBrains</strong>.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>👨&zwj;💻 Who Can Use Copilot?</h3>\r\n\r\n<p>GitHub Copilot is ideal for:</p>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>Beginners</strong> who want help learning how to write code.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Students</strong> who want to complete assignments faster and understand patterns.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Professional developers</strong> who want to speed up repetitive tasks.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Teams</strong> that need to maintain consistent code quality and standards.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🔐 Is Copilot Safe?</h3>\r\n\r\n<p>Copilot is a tool, not a replacement for critical thinking. Developers should always review the code it suggests, as it may occasionally provide outdated or insecure code. It&rsquo;s a productivity booster &mdash; not a decision-maker.</p>\r\n\r\n<hr />\r\n<h3>🌍 The Future of Coding with AI</h3>\r\n\r\n<p>With tools like GitHub Copilot, AI is becoming a co-pilot &mdash; not just for planes, but for programmers. It&rsquo;s changing how we write code, making development faster, easier, and more creative.</p>\r\n\r\n<p>The future of software development is not just about writing every line yourself &mdash; it&rsquo;s about <strong>collaborating with AI</strong> to build amazing things faster.</p>",
+    "post_date": "2025-07-27",
+    "categories": "Science and Technology",
+    "snippet": "AI tool that change the way of doing programming.",
+    "like": []
+  }
+},
+{
+  "model": "blogg.post",
+  "pk": 26,
+  "fields": {
+    "title": "🤖 Different AI Tools Every Developer Should Know in 2025",
+    "image": "images/ai_tools.jpg",
+    "author": [
+      "Aayushma"
+    ],
+    "body": "<p>Artificial Intelligence is no longer just a buzzword &mdash; it&rsquo;s now a <strong>coding companion</strong>. From writing code to debugging and documentation, AI is helping developers work faster and smarter. In this blog, we&rsquo;ll explore some of the <strong>most powerful AI tools</strong> that every developer should know about.</p>\r\n\r\n<hr />\r\n<h3>🧠 1. GitHub Copilot &ndash; <em>Your AI Pair Programmer</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Autocompletes your code, suggests entire functions, and writes boilerplate based on comments.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Writing code quickly in Python, JavaScript, TypeScript, and more.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> It understands your coding patterns and even suggests unit tests.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p>💡 <em>Think of it as autocomplete on steroids.</em></p>\r\n\r\n<hr />\r\n<h3>🔍 2. Tabnine &ndash; <em>AI Code Completion That Learns With You</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Predicts and completes lines of code based on your existing project style.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Developers who want private, secure, and customizable AI.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> It works offline, making it a great tool for sensitive projects.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🐞 3. CodeWhisperer by AWS &ndash; <em>AI Assistant for Cloud Coders</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Suggests code with AWS APIs and services in mind.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Developers working in the AWS ecosystem.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> It integrates naturally with AWS Lambda, S3, and other services.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>📘 4. Codex (OpenAI) &ndash; <em>Brains Behind Many Coding AIs</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Powers GitHub Copilot and other tools by understanding natural language and converting it into code.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Building your own AI-powered dev tools.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> You can literally tell it &ldquo;create a weather app,&rdquo; and it starts writing code.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>✍️ 5. AskCodi &ndash; <em>AI for Documentation, Testing, and More</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Helps generate docstrings, test cases, and even SQL queries.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Clean coding, documentation, and backend devs.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> It&rsquo;s like a Swiss Army knife for developers.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🧪 6. Ponicode &ndash; <em>AI-Powered Test Generator</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Automatically writes unit tests.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Backend developers and QA teams.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> Saves time and improves test coverage without the headache.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🔎 7. Sourcery &ndash; <em>AI Code Refactor Tool</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Improves and refactors Python code automatically.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Python developers who want cleaner, more efficient code.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> It turns messy logic into elegant functions.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🌐 8. ChatGPT (for Devs) &ndash; <em>Your Friendly AI Debugging Buddy</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> Explains code, finds bugs, generates snippets, and even helps with algorithm design.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Learning, brainstorming, and getting unstuck.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> You can have an actual conversation with AI while solving a coding problem.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h3>🛠️ 9. Replit Ghostwriter &ndash; <em>Full AI Workspace Assistant</em></h3>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p><strong>What it does:</strong> AI assistant in Replit that helps write code, debug, and deploy.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Best for:</strong> Web devs, students, and hobby projects.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p><strong>Why it&rsquo;s cool:</strong> Instant cloud-based setup and collaboration.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<hr />\r\n<h2>🚀 Why Use AI Tools as a Developer?</h2>\r\n\r\n<ul>\r\n\t<li>\r\n\t<p>✅ Speed up development</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>✅ Improve code quality</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>✅ Automate boring tasks</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>✅ Learn faster</p>\r\n\t</li>\r\n\t<li>\r\n\t<p>✅ Focus on logic and creativity</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p>AI is not replacing developers &mdash; it&#39;s <strong>empowering</strong> them to build better software in less time.</p>\r\n\r\n<hr />\r\n<h3>👨&zwj;💻 Final Thoughts</h3>\r\n\r\n<p>The future of programming is <strong>human + AI</strong>. Whether you&#39;re a beginner or a pro, these AI tools can boost your productivity and help you write cleaner, smarter code. Start small, experiment, and let AI take care of the heavy lifting while you focus on building what really matters.</p>",
+    "post_date": "2025-07-27",
+    "categories": "coding",
+    "snippet": "AI Tools For Developers.",
+    "like": []
+  }
+}
+]
